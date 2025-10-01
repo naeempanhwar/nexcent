@@ -1,0 +1,575 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  color: #717171;
+}
+
+img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+h1 {
+  font-size: 64px;
+  font-weight: 600;
+  color: #180b0b;
+
+}
+
+h2 {
+  font-size: 36px;
+  color: #4d4d4d;
+}
+
+h3 {
+  font-size: 28px;
+  color: #4d4d4d;
+}
+
+p {
+  font-size: 14px;
+  color: #4d4d4d;
+}
+
+.row {
+  display: flex;
+  direction: row;
+}
+
+.container {
+  max-width: 1280px;
+  width: 100%;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.btn {
+  font-size: 16px;
+  padding: 14px 32px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.btn-sm {
+  font-size: 14px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.btn-primary {
+  color: white;
+  background-color: #4caf4f;
+}
+
+.btn-secondary {
+  color: #4caf4f;
+  background: transparent;
+}
+
+.text-primary {
+  color: #4caf4f;
+}
+
+/* Navber section */
+.navbar-section {
+  position: sticky;
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+.navbar-section .row {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-links li a {
+  font-size: 16px;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.nav-links li a:hover {
+  color: #000000;
+}
+
+/* Hero section */
+
+.hero-section {
+  background-color: #f5f7fa;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  margin-bottom: 240px;
+}
+
+.hero-section .row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-section .col-1 {
+  width: 50%;
+}
+
+.hero-section p {
+  margin-top: 32px;
+}
+
+.hero-section .btn {
+  margin-top: 32px;
+}
+
+/* client section*/
+.client-section .row {
+  flex-direction: column;
+}
+
+.client-section .col-1 {
+  text-align: center;
+}
+
+.client-section p {
+  margin-top: 16px;
+}
+
+.client-section .col-2 .row {
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+}
+
+.client-section .logo-wrapper {
+  width: 48px;
+  height: 48px;
+}
+
+.client-section .logo-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.client-section .col-2 {
+  margin-top: 40px;
+}
+
+/* single section*/
+
+.single-section {
+  background-color: #ffff;
+  margin-top: 240px;
+}
+
+.single-section .row {
+  justify-content: space-between;
+  margin-top: 16px;
+  gap: 25px;
+}
+
+.single-section .top-wrapper {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+}
+
+.single-section p {
+  text-align: center;
+  margin-top: 9px;
+}
+
+.single-section .col {
+  width: 33.33%;
+}
+
+.single-section .card {
+  flex-direction: row;
+  background-color: #ffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 24px 32px;
+  text-align: center;
+  height: 100%;
+}
+
+.single-section .card h3 {
+  margin: auto;
+  text-align: center;
+}
+
+/* page section*/
+
+.page-section {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.page-section .row {
+  justify-content: space-between;
+}
+
+.page-section .col-1 img {
+  align-content: center;
+}
+
+.page-section .col-2 {
+  align-content: center;
+  width: 60%;
+}
+
+.page-section .col-2 .para {
+  margin-top: 16px;
+}
+
+.page-section .btn {
+  margin-top: 32px;
+}
+
+/* local-section */
+
+.local-section {
+  background-color: #f5f7fa;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.local-section .row {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.local-section p {
+  margin-top: 8px;
+}
+
+.local-section .counter-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 40px;
+}
+
+.counter-wrapper .card {
+  display: flex;
+  align-items: center;
+}
+
+.local-section .col-1 {
+  width: 40%;
+}
+
+.local-section .col-2 {
+  width: 50%;
+}
+
+/* side-section*/
+
+.side-section {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.side-section .row {
+  justify-content: space-between;
+}
+
+.side-section .col-1 {
+  align-content: center;
+  width: 40%;
+}
+
+.side-section .col-2 {
+  align-content: center;
+  width: 50%;
+}
+
+.side-section .col-2 h2 {
+  margin-bottom: 16px;
+}
+
+.side-section .btn-primary {
+  margin-top: 32px;
+}
+
+/* Meet section */
+
+.meet-section {
+  background-color: #f5f7fa;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.meet-section .row {
+  justify-content: space-between;
+}
+
+.meet-section .col-1 {
+  align-content: center;
+}
+
+.meet-section .col-2 {
+  width: 60%;
+  align-content: center;
+}
+
+.meet-section .col-2 p {
+  margin-bottom: 16px;
+}
+
+.meet-section .col-2 h3 {
+  margin-bottom: 10px;
+  margin-top: 8px;
+}
+
+.meet-section .meet-customer {
+  display: flex;
+  gap: 8px;
+  text-align: center;
+  margin-top: 32px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.meet-section .text-primary {
+  font-size: 20px;
+}
+
+/* Market section */
+
+.mar-section {
+  background-color: #ffff;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.mar-section .row {
+  justify-content: space-between;
+  margin-top: 16px;
+  gap: 25px;
+}
+
+.mar-section .top-wrapper {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+}
+
+.mar-section p {
+  text-align: center;
+  margin-top: 9px;
+
+}
+
+
+.mar-section .card h4 {
+  text-align: center;
+  margin-top: 21px;
+}
+
+.mar-section .image-wrapper {
+  height: 286px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.mar-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mar-section .body-inner {
+  padding: 16px 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  background-color: #F5F7FA;
+}
+
+.mar-section .card-body {
+  display: flex;
+  justify-content: center;
+  margin-top: -55px;
+}
+
+.mar-section .card-body p {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+
+
+/*get-section*/
+.get-section {
+  background-color: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.get-section h2 {
+  font-size: 64px;
+  color: #263238;
+}
+
+.get-section .top-wrapper {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+}
+
+.get-section .btn {
+  margin-top: 32px;
+}
+
+
+/*Sectiom-footer*/
+
+.footer {
+  background: #263238;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.footer .row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.footer-brand p {
+  color: #ffff;
+  padding-top: 40px;
+  width: 65%;
+  line-height: 2;
+}
+
+.social-icons {
+  display: flex;
+  margin-top: 40px;
+  gap: 30px;
+  color: #F5F7FA;
+}
+
+.footer-col h4 {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.footer ul {
+  display: flex;
+  flex-direction: column;
+  color: #f5f7fa;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.footer ul li {
+  font-size: 14px;
+}
+
+.subscribe-box h3 {
+  font-size: 20px;
+  color: #ffff;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  background-color: #3a464c;
+  border-radius: 8px;
+  padding: 5px 10px;
+  margin-top: 24px;
+}
+
+.input-container input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+.card {
+      width: 300px;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+
+    .card-content a {
+      text-decoration: none;
+      color: #4caf4f;
+      
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .card-content a:hover {
+      text-decoration: underline;
+    }
